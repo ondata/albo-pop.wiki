@@ -37,8 +37,14 @@ Analizzando il codice della pagina si vede come il **titolo** sia contenuto all'
 </a>
 ```
 
+La **data di pubblicazione** è invece nella V colonna della tabella, che in XPATH è `//tbody/tr/td[5]`
+
+I dati utili invece per creare l'**URL** univoco di un singolo elemento sono "nascosti" sempre nel codice HTML di sopra, nella funzione `onclick associata al tag `<a>` presente nella terza colonna, che in XPATH si traduce in `//tr/td[3]//a/@onclick`
+
+Quindi in sintesi:
+
 Descrizione|Proprietà|XPATH
 ---|---|---
 Per ricavare il titolo|title|//a/span
-Per ricavare la porzione di testo in cui è contenuto l'ID del singolo elemento|link|//tr/td[3]//a/@onclick
 Per ricavare la data di pubblicazione|pubdate|//tbody/tr/td[5]
+Per ricavare la porzione di testo in cui è contenuto l'ID del singolo elemento|link|//tr/td[3]//a/@onclick
