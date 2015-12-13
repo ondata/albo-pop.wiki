@@ -26,7 +26,16 @@ Sotto uno screenshot dell'albo: il titolo è quello della colonna DESCRIZIONE, l
 
 ![screenshot_albo](http://i.imgur.com/tJBYzqi.png)
 
-## XPATH che è possibili utilizzare
+## XPATH che è possibile utilizzare
+Analizzando il codice della pagina si vede come il titolo sia contenuto all'interno di 
+
+```html
+<a style="cursor:pointer;" onclick="javascript:document.getElementById('id_pubbl').value ='11398';document.getElementById('form_dettaglio').submit();">
+	<span class="ellipsis_text">
+		CONTRIBUTO STRAORDINARIO - NOVI FAMILIA SOC. COOP. SOCIALE " MANIFESTAZIONE NATALIZIE 2015"
+	</span>
+</a>
+```
 
 Descrizione|Proprietà|XPATH
 ---|---|---
