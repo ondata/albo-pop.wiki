@@ -39,8 +39,10 @@ Analizzando il codice della pagina si vede come il **titolo** sia contenuto all'
 
 La **data di pubblicazione** è invece nella V colonna della tabella, che in XPATH è `//tbody/tr/td[5]`
 
-I dati utili invece per creare l'**URL** univoco di un singolo elemento sono "nascosti" sempre nel codice HTML di sopra, nella funzione `onclick` associata al tag <a>` presente nella terza colonna, che in XPATH si traduce in `//tr/td[3]//a/@onclick. 
+I dati utili invece per creare l'**URL** univoco di un singolo elemento sono "nascosti" sempre nel codice HTML di sopra, nella funzione `onclick` associata al tag `<a>` presente nella terza colonna, che in XPATH si traduce in `//tr/td[3]//a/@onclick. 
+
 La stringa estratta avrà questa struttura: `javascript:document.getElementById('id_pubbl').value ='11398';document.getElementById('form_dettaglio').submit();`
+
 Da questa basterà estrarre il valore numerico contenuto (si veda in seguito).
 
 Quindi in sintesi:
