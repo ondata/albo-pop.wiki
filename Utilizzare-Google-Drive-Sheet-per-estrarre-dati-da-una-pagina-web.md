@@ -54,4 +54,6 @@ Per ricavare la data di pubblicazione|pubdate|//tbody/tr/td[5]
 Per ricavare la porzione di testo in cui è contenuto l'ID del singolo elemento|link|//tr/td[3]//a/@onclick
 
 # In azione
-In [questo](https://docs.google.com/spreadsheets/d/1X7QzTEnTNKXBz16yZDEYK06oOORXZWn-lgmImcaljIc/edit?usp=sharing) foglio elettronico è stata utilizzata la funzione XPATH 
+In [questo](https://docs.google.com/spreadsheets/d/1X7QzTEnTNKXBz16yZDEYK06oOORXZWn-lgmImcaljIc/edit?usp=sharing) foglio elettronico è stata utilizzata la funzione `IMPORTXML` e le query XPATH definite sopra, per estrarre i dati descritti sopra.
+
+L'albo pretorio è diviso in più pagine e in questo foglio vengono estratti dati dalle ultime 5 (per data decrescente).
