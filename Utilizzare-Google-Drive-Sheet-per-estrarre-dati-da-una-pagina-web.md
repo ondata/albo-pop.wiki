@@ -52,3 +52,6 @@ Descrizione|Proprietà|XPATH
 Per ricavare il titolo|title|//a/span
 Per ricavare la data di pubblicazione|pubdate|//tbody/tr/td[5]
 Per ricavare la porzione di testo in cui è contenuto l'ID del singolo elemento|link|//tr/td[3]//a/@onclick
+
+# In azione
+In [questo](https://docs.google.com/spreadsheets/d/1X7QzTEnTNKXBz16yZDEYK06oOORXZWn-lgmImcaljIc/edit?usp=sharing) foglio elettronico è stata utilizzata la funzione XPATH 
