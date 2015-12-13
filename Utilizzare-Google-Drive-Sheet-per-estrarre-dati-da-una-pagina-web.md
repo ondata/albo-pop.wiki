@@ -27,7 +27,7 @@ Sotto uno screenshot dell'albo: il titolo è quello della colonna DESCRIZIONE, l
 ![screenshot_albo](http://i.imgur.com/tJBYzqi.png)
 
 ## XPATH che è possibile utilizzare
-Analizzando il codice della pagina si vede come il titolo sia contenuto all'interno di 
+Analizzando il codice della pagina si vede come il **titolo** sia contenuto all'interno di un tag `<span>`, figlio di un tag `<a>`, che in XPATH è `//a/span`.
 
 ```html
 <a style="cursor:pointer;" onclick="javascript:document.getElementById('id_pubbl').value ='11398';document.getElementById('form_dettaglio').submit();">
