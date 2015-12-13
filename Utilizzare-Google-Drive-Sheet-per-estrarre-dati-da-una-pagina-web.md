@@ -17,3 +17,8 @@ IMPORTXML(url; query_xpath)
 Un riferimento didattico molto utile per approfondire l'XPATH è [http://www.w3schools.com/xpath/](http://www.w3schools.com/xpath/).
 
 # L'esempio dell'albo pretorio di Altavilla Milicia
+Nel righe seguenti verrà illustrato come utilizzare la funzione IMPORTXML per estrarre i dati dall'[Albo Pretorio di Altavilla Milicia](http://www.comune.altavillamilicia.pa.it/altavilla/mc/mc_p_ricerca.php). In particolare verranno estratti quegli elementi minimi che consentono di produrre un **feed RSS** da questa sorgente dati:
+* titolo;
+* data di pubblicazione;
+* URL dell'elemento pubblicato in albo.
+
