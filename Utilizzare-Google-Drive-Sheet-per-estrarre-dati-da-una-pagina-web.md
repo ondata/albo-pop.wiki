@@ -25,3 +25,11 @@ Nel righe seguenti verrà illustrato come utilizzare la funzione IMPORTXML per e
 Sotto uno screenshot dell'albo: il titolo è quello della colonna DESCRIZIONE, la data di pubblicazione è quella di INIZIO e l'URL univoco dell'elemento in albo è all'interno del codice HTML della pagina.
 
 ![screenshot_albo](http://i.imgur.com/tJBYzqi.png)
+
+## XPATH che è possibili utilizzare
+
+Descrizione|Proprietà|XPATH
+---|---|---
+Per ricavare il titolo|title|//a/span
+Per ricavare la porzione di testo in cui è contenuto l'ID del singolo elemento|link|//tr/td[3]//a/@onclick
+Per ricavare la data di pubblicazione|pubdate|//tbody/tr/td[5]
