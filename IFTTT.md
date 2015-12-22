@@ -22,3 +22,9 @@ La ricetta IFTTT va preparata come sotto:
 5. il **corpo del messaggio** ha questa struttura tipo chat_id=@IlMioCanale&text= {{EntryTitle}} {{EntryUrl}}, dove il IlMioCanale è la parte finale dell'URL pubblico del canale. In "https://telegram.me/comunepalermonews" sarebbe "comunepalermonews".
 
 ![](http://i.imgur.com/srx8bji.png)
+
+## Note
+IFTTT funziona bene con un feed RSS che fa da trigger alle seguenti due condizioni:
+
+* supera la [validazione](https://validator.w3.org/feed/);
+* contiene URL univoci nei tag `<link>`
