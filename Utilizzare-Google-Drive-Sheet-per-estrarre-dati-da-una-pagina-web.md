@@ -14,7 +14,8 @@ IMPORTXML(url; query_xpath)
   * Il valore per url deve essere racchiuso tra virgolette o essere un riferimento a una cella contenente il testo appropriato.
 * query_xpath - La query XPath da eseguire sui dati strutturati.
 
-Un riferimento didattico molto utile per approfondire l'XPATH è [http://www.w3schools.com/xpath/](http://www.w3schools.com/xpath/).
+Un riferimento didattico molto utile per approfondire l'XPATH è [http://www.w3schools.com/xsl/xpath_intro.asp](http://www.w3schools.com/xsl/xpath_intro.asp).
+Esistono anche estensioni per browser che aiutano ad orientarsi con l'XPATH, ad esempio [questa](https://chrome.google.com/webstore/detail/xpath-helper/hgimnogjllphhhkhlmebbmlgjoejdpjl?hl=en).
 
 # L'esempio dell'albo pretorio di Altavilla Milicia
 Nel righe seguenti verrà illustrato come utilizzare la funzione IMPORTXML per estrarre i dati dall'[Albo Pretorio di Altavilla Milicia](http://www.comune.altavillamilicia.pa.it/altavilla/mc/mc_p_ricerca.php). In particolare verranno estratti quegli elementi minimi che consentono di produrre un **feed RSS** da questa sorgente dati:
@@ -57,5 +58,21 @@ Per ricavare la porzione di testo in cui è contenuto l'ID del singolo elemento|
 In [questo](https://docs.google.com/spreadsheets/d/1X7QzTEnTNKXBz16yZDEYK06oOORXZWn-lgmImcaljIc/edit?usp=sharing) foglio elettronico è stata utilizzata la funzione `IMPORTXML` e le query XPATH definite sopra, per estrarre i dati descritti sopra.
 
 L'albo pretorio è diviso in più pagine e in questo foglio vengono estratti dati dalle ultime 5 (per data decrescente).
+Una volta estratto l'ID del singolo documento documento, il testo dell'oggetto, e la data, possiamo generare l'ultima colonna che contenga il link al singolo documento.
+
+Per fare questo dobbiamo generare i vari URL. Nel foglio pagine troviamo un URL senza il numero di pagina a cui dobbiamo unire l'ID del documento specifico.
+
+lo possiamo fare con una funzione di questo tipo:
+
+`=if(C2="","",pagine!$A$9&C3)`
+
+Oppure con: 
+
+`=CONCATENATE("pagine!$A$9", C3)`
+
+Ottenute le quattro colonne con una query possiamo estrarre quelle che ci interessano in modo da avere un foglio pulito con i dati necessari: Testo, pubDate, ID e link (come puoi vedere nel foglio "output").
+
+Ora possiamo pubblicare questo foglio elettronico come pagina web (File>Publish to the Web). Google Sheets genererà un URL pubblico alla pagina con i dati puliti (che si aggiornano automaticamente).
+Su questa pagina è possibile lavorare in diversi modi per generare un feed RSS: via scripting, ovvero scrivendo uno scraper (come [questo](https://github.com/eccoilmoro/albopretoriobassa)), oppure utilizzando [Kimonolabs](www.kimonolabs.com).
 
 ... to be continued
