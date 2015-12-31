@@ -1,4 +1,4 @@
-[Home](wiki)
+[Home](https://github.com/aborruso/albo-pop/wiki)
 
 [FAQ](FAQ)
 
