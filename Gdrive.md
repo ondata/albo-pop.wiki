@@ -6,3 +6,4 @@ Gdrive, ed in particolare **Gdrive sheet** può essere uno strumento molto utile
 
 Guide utili per Albo POP:
 * [Utilizzare Google Drive Sheet per estrarre dati da una pagina web](Utilizzare-Google-Drive-Sheet-per-estrarre-dati-da-una-pagina-web)
+* [Pubblicare uno sheet come HTML e predisporlo allo scraping con Kimono](Gdrive:-pubblicare-uno-sheet-come-HTML-e-predisporlo-allo-scraping-con-Kimono)
