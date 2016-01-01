@@ -12,5 +12,6 @@ La data di pubblicazione dell'intero feed (probabilmente assimilabile alla data 
 
 Gli elementi dell'albo si trovano invece in una tabella annidata ad un `div` con id `boge`. La prima riga della tabella rappresenta l'intestazione, le successive sono gli elementi veri e propri. Dall'intestazione si deduce che le righe hanno i seguenti campi: numero, data registrazione, richiedente, oggetto, inizio pubblicazione, fine pubblicazione. Solitamente i campi data registrazione e inizio pubblicazione coincidono. Le date hanno il formato
 
->    `dd/mm/yyyy`
+>    `dd/mm/yyyy` .
  
+Tutti i valori all'interno delle righe sono all'interno di un tag `span`. Inoltre, nel campo oggetto la descrizione è all'interno di un elemento di tipo `span` che può essere seguito da una lista contenente dei link a dei documenti collegati. 
