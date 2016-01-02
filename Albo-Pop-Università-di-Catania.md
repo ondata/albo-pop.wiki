@@ -15,3 +15,8 @@ Gli elementi dell'albo si trovano invece in una tabella annidata ad un `div` con
 >    `dd/mm/yyyy` .
  
 Tutti i valori all'interno delle righe sono all'interno di un tag `span`. Inoltre, nel campo oggetto la descrizione è all'interno di un elemento di tipo `span` che può essere seguito da una lista contenente dei link a dei documenti collegati. 
+
+## Parser
+
+L'idea di realizzare una trasformazione xsl per generare il feed RSS è stata abbandonata perchè la pagina
+html contiene degli errori di sintassi.
