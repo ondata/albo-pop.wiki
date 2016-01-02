@@ -4,6 +4,4 @@
 
 [Strumenti](Strumenti)
 
-[Ricette](Ricette)
-
 [Documenti utili](Documenti-utili-(modelli,-ecc...))
