@@ -30,7 +30,7 @@ function transform(data) {
   for(var key in data.results.collection1){
    
     var newtitle = {
-    "href": "http://pubblicazioni.saga.it/publishing/AP/docDetail.do?docId%3D"+resid[1]+"%26org%3Dpedara",
+    "href": data.results.collection1[key].href ,
     "text": data.results.collection1[key].title 
     }
     data.results.collection1[key].title = newtitle;
