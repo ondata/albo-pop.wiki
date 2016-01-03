@@ -17,7 +17,7 @@ for(var key in data.results.collection1){
 
 ## Modificare l'output di kimono in modo che title e link del feed RSS siano correttamente mappati
 
-In alcuni casi non è possibile estrarre con Google Docs link al documento e testo dalla stessa cella. Il nostro foglio avrà quindi una colonna che contiene il testo, e una che contiene il link, come in (questo caso.)[https://docs.google.com/spreadsheets/d/1D7k34WMHqYLy4M7hkJ-_KqRpBMlWOzBo10Bj97rv6GQ/pubhtml?gid=1867732331&single=true]. 
+In alcuni casi non è possibile estrarre con Google Docs link al documento e testo dalla stessa cella. Il nostro foglio avrà quindi una colonna che contiene il testo, e una che contiene il link, come in [questo caso.](https://docs.google.com/spreadsheets/d/1D7k34WMHqYLy4M7hkJ-_KqRpBMlWOzBo10Bj97rv6GQ/pubhtml?gid=1867732331&single=true) 
 
 Se vogliamo ricomporre link e testo insieme in modo che ogni elemento del feed RSS punti al link giusto dobbiamo usare questo codice nell'editor di Kimono, modificando l'API.
 
