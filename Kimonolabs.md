@@ -14,3 +14,29 @@ for(var key in data.results.collection1){
   }
   
 ```
+
+## Modificare l'output di kimono in modo che title e link del feed RSS siano correttamente mappati
+
+```javascript
+function transform(data) {
+  // filter functions are passed the whole API response object
+  // you may manipulate or add to this data as you want
+
+  // query parameters exist in the global scope, for example:
+  // http://www.kimonolabs.com/apis/<API_ID>/?apikey=<API_KEY>&myparam=test
+  // query.myparam == 'test'; // true
+  
+ 
+  for(var key in data.results.collection1){
+   
+    var newtitle = {
+    "href": "http://pubblicazioni.saga.it/publishing/AP/docDetail.do?docId%3D"+resid[1]+"%26org%3Dpedara",
+    "text": data.results.collection1[key].title 
+    }
+    data.results.collection1[key].title = newtitle;
+        
+  }
+
+  return data;
+}
+```
