@@ -19,14 +19,6 @@ for(var key in data.results.collection1){
 
 ```javascript
 function transform(data) {
-  // filter functions are passed the whole API response object
-  // you may manipulate or add to this data as you want
-
-  // query parameters exist in the global scope, for example:
-  // http://www.kimonolabs.com/apis/<API_ID>/?apikey=<API_KEY>&myparam=test
-  // query.myparam == 'test'; // true
-  
- 
   for(var key in data.results.collection1){
    
     var newtitle = {
