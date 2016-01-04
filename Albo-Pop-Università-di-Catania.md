@@ -35,3 +35,5 @@ Per creare il bot telegram necessario ho seguito la guida [https://core.telegram
 
 E' stato necessario modificare il body del messaggio inviato a telegram dal maker channel aggiungendo il corpo dell'item rss poichè nel feedil titolo di ogni entry contiene solo il numero dell'avviso.
 `chat_id=@albounict&text= {{EntryTitle}} {{EntryUrl}}{{EntryContent}}`
+
+La ricetta IFTTT ha id 31908607.
