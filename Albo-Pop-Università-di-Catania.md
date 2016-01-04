@@ -32,3 +32,6 @@ Per automatizzare gli annunci di nuovi elementi nell'albo su Telegram ho seguito
 [https://github.com/aborruso/albo-pop/wiki/IFTTT](https://github.com/aborruso/albo-pop/wiki/IFTTT).
 
 Per creare il bot telegram necessario ho seguito la guida [https://core.telegram.org/bots#botfather](BotFather - Create a new bot)
+
+E' stato necessario modificare il body del messaggio inviato a telegram dal maker channel aggiungendo il corpo dell'item rss poichè nel feedil titolo di ogni entry contiene solo il numero dell'avviso.
+`chat_id=@albounict&text= {{EntryTitle}} {{EntryUrl}}{{EntryContent}}`
