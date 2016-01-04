@@ -25,3 +25,8 @@ Tutti i valori all'interno delle righe sono all'interno di un tag `span`. Inoltr
 
 L'idea di realizzare una trasformazione xsl per generare il feed RSS è stata abbandonata perchè la pagina
 html contiene degli errori di sintassi. Sono stati invece realizzati tre script PHP. Tutti e tre usano l'implementazione delle [api DOM (Document Object Model) in PHP](http://php.net/manual/en/book.dom.php).
+
+## Diffusione su Telegram
+
+Per automatizzare gli annunci di nuovi elementi nell'albo su Telegram ho seguito la
+[https://github.com/aborruso/albo-pop/wiki/IFTTT](Guida IFTTT)
