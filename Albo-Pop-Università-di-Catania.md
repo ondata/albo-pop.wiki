@@ -1,5 +1,6 @@
 # Albo _Pop_ dell'Università degli Studi di Catania
 
+Il feed generato è disponibile all'indirizzo [http://blog.spaziogis.it/static/ods/data/albopop/unict/unict2RSS.php](http://blog.spaziogis.it/static/ods/data/albopop/unict/unict2RSS.php)
 ## Albo Ufficiale
 
 L'albo ufficiale dell'Università degli Studi di Catania si trova al seguente indirizzo
@@ -16,7 +17,7 @@ Gli elementi dell'albo si trovano invece in una tabella annidata ad un `div` con
  
 Tutti i valori all'interno delle righe sono all'interno di un tag `span`. Inoltre, nel campo oggetto la descrizione è all'interno di un elemento di tipo `span` che può essere seguito da una lista contenente dei link a dei documenti collegati. 
 
-## Parser
+## Generatore di Feed
 
 L'idea di realizzare una trasformazione xsl per generare il feed RSS è stata abbandonata perchè la pagina
-html contiene degli errori di sintassi.
+html contiene degli errori di sintassi. Sono stati invece realizzati tre script PHP. Tutti e tre usano l'implementazione delle [api DOM (Document Object Model) in PHP](http://php.net/manual/en/book.dom.php).
