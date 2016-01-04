@@ -1,6 +1,8 @@
 # Albo _Pop_ dell'Università degli Studi di Catania
 
 Il feed generato è disponibile all'indirizzo [http://blog.spaziogis.it/static/ods/data/albopop/unict/unict2RSS.php](http://blog.spaziogis.it/static/ods/data/albopop/unict/unict2RSS.php)
+
+Il canale telegram è [https://telegram.me/albounict](https://telegram.me/albounict)
 ## Albo Ufficiale
 
 L'albo ufficiale dell'Università degli Studi di Catania si trova al seguente indirizzo
