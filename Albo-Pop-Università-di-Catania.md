@@ -29,4 +29,6 @@ html contiene degli errori di sintassi. Sono stati invece realizzati tre script 
 ## Diffusione su Telegram
 
 Per automatizzare gli annunci di nuovi elementi nell'albo su Telegram ho seguito la
-[https://github.com/aborruso/albo-pop/wiki/IFTTT](Guida IFTTT)
+[https://github.com/aborruso/albo-pop/wiki/IFTTT](Guida IFTTT).
+
+Per creare il bot telegram necessario ho seguito la guida [https://core.telegram.org/bots#botfather](BotFather - Create a new bot)
