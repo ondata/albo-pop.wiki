@@ -5,7 +5,7 @@ La pagina web dell'albo è [http://ws1.unict.it/albo/](http://ws1.unict.it/albo/
 Il feed generato è disponibile all'indirizzo [http://blog.spaziogis.it/static/ods/data/albopop/unict/unict2RSS.php](http://blog.spaziogis.it/static/ods/data/albopop/unict/unict2RSS.php)
 
 Oltre che sul feed rss, gli avvisi dell'albo POP sono diffusi attraverso i seguenti canali:
-* canale telegram è [https://telegram.me/albounict](https://telegram.me/albounict), attualmente non funzionante;
+* canale telegram è [https://telegram.me/albounict](https://telegram.me/albounict);
 * pagina Facebook [https://www.facebook.com/albopopunict](https://www.facebook.com/albopopunict);
 * canale IRC `#dmi` sul server irc.azzurra.org.
 
