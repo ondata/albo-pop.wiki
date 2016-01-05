@@ -4,7 +4,11 @@ La pagina web dell'albo è [http://ws1.unict.it/albo/](http://ws1.unict.it/albo/
 
 Il feed generato è disponibile all'indirizzo [http://blog.spaziogis.it/static/ods/data/albopop/unict/unict2RSS.php](http://blog.spaziogis.it/static/ods/data/albopop/unict/unict2RSS.php)
 
-Il canale telegram è [https://telegram.me/albounict](https://telegram.me/albounict)
+Oltre che sul feed rss, gli avvisi dell'albo POP sono diffusi attraverso i seguenti canali:
+* canale telegram è [https://telegram.me/albounict](https://telegram.me/albounict), attualmente non funzionante;
+* pagina Facebook [https://www.facebook.com/albopopunict](https://www.facebook.com/albopopunict);
+* canale IRC `#dmi` sul server irc.azzurra.org.
+
 ## Albo Ufficiale
 
 L'albo ufficiale dell'Università degli Studi di Catania si trova al seguente indirizzo
@@ -38,3 +42,11 @@ E' stato necessario modificare il body del messaggio inviato a telegram dal make
 `chat_id=@albounict&text= {{EntryTitle}} {{EntryUrl}}{{EntryContent}}`
 
 La ricetta IFTTT ha id 31908607.
+
+## Diffusione su Facebook
+
+Una analoga ricetta è stata creata per inviare le notifiche sulla apposita pagina facebook [https://www.facebook.com/albopopunict](Albo POP Unict). Il maker channel è identico a quello usato per la ricetta relativa a telegram, mentre per l'action channel ne ho usato uno di tipo Facebook Pages.
+
+## Diffusione su IRC
+
+Il bot `bernardo` notifica gli avvisi sul canale IRC `#dmi` sul server irc.azzurra.org. Tutto questo grazie all'intervento del gestore del canale.
