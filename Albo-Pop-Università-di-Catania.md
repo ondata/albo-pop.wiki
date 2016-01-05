@@ -1,5 +1,6 @@
 # Albo _Pop_ dell'Università degli Studi di Catania
 
+
 La pagina web dell'albo è [http://ws1.unict.it/albo/](http://ws1.unict.it/albo/).
 
 Il feed generato è disponibile all'indirizzo [http://blog.spaziogis.it/static/ods/data/albopop/unict/unict2RSS.php](http://blog.spaziogis.it/static/ods/data/albopop/unict/unict2RSS.php)
