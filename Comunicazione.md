@@ -7,3 +7,8 @@ L'iconografia di Albo POP si rifà alla [Marilyn di Andy Warhol](https://goo.gl/
 * ...
 
 ![](http://i.imgur.com/JPgALdy.png)
+
+# Cover pagine facebook
+Le dimensioni di un'immagine di copertina di una cover facebook sono ` 851 x 315 `. Spesso sono state usate cover che richiamano l'idea del fare girare una notizia. Come logo, sempre quello in stile POP.
+
+![](http://i.imgur.com/pDmq5jh.png)
