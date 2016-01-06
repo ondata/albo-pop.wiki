@@ -1,6 +1,6 @@
 
 ## XPath CheatSheet
-// To test XPath in your Chrome Debugger: $x('/html/body')
+`// To test XPath in your Chrome Debugger: $x('/html/body')
 // http://www.jittuu.com/2012/2/14/Testing-XPath-In-Chrome/
 
 
@@ -213,4 +213,4 @@ following-sibling   // indicates all the nodes that have the same parent as the 
 parent(..)          // indicates the single node that is the parent of the context node. It can be abbreviated as two periods (..).
 preceding           // indicates all the nodes that precede the context node in the document except any ancestor, attribute and namespace nodes.
 preceding-sibling   // indicates all the nodes that have the same parent as the context node and appear before the context node in the source document.
-self (.)            // indicates the context node itself. It can be abbreviated as a single period (.).
+self (.)            // indicates the context node itself. It can be abbreviated as a single period (.).`
