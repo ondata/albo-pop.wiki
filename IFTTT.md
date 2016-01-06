@@ -9,7 +9,7 @@ Due i canali necessari:
 Prima di creare la ricetta è necessario:
 
 1. avere creato un **canale pubblico** Telegram (appuntarsi l'URL del canale);
-2. avere creato un bot Telegram (appuntarsi il token e il nome dell'utente del bot);
+2. avere creato un bot Telegram (vedi la guida [https://core.telegram.org/bots#botfather](https://core.telegram.org/bots#botfather), appuntarsi il token e il nome dell'utente del bot);
 3. rendere **amministratore** del canale creato prima [1] l'**utente del bot** creato [2], che di solito ha un nome come @NomeBot_bot;
 4. avere un feed RSS sorgente.
 
