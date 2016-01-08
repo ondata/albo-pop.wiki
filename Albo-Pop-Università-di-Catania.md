@@ -1,5 +1,6 @@
 # Albo _Pop_ dell'Università degli Studi di Catania
 
+![Unict logo in POP version](http://www.dmi.unict.it/~longo/unictpop.png)
 
 La pagina web dell'albo è [http://ws1.unict.it/albo/](http://ws1.unict.it/albo/).
 
