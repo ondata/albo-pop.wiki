@@ -1,5 +1,3 @@
-##Come aggiungere un Comune alla lista
-
 [Questa](https://github.com/aborruso/albo-pop/tree/gh-pages/_comune) è la cartella che contiene i file dei singoli comuni.
 
 I files sono scritti in [Markdown](https://daringfireball.net/projects/markdown/). 
