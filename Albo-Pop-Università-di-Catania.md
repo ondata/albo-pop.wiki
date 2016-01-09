@@ -52,3 +52,7 @@ Una analoga ricetta è stata creata per inviare le notifiche sulla apposita pagi
 ## Diffusione su IRC
 
 Il bot `bernardo` notifica gli avvisi sul canale IRC `#dmi` sul server irc.azzurra.org. Tutto questo grazie all'intervento del gestore del canale.
+
+## Diffusione su Twitter
+
+E' stato creato un account apposito `@albopopunict` usando un alias alla mia casella di posta GMail. Si noti che gli alias gmail esistono e non devono essere creati. Ad esempio, qualsiasi mail inviata a `<nomeutente>+<alias>@gmail.com` verrà rediretta all'account `<nomeutente>@gmail.com`.
