@@ -55,4 +55,4 @@ Il bot `bernardo` notifica gli avvisi sul canale IRC `#dmi` sul server irc.azzur
 
 ## Diffusione su Twitter
 
-E' stato creato un account apposito `@albopopunict` usando un alias alla mia casella di posta GMail. Si noti che gli alias gmail esistono e non devono essere creati. Ad esempio, qualsiasi mail inviata a `<nomeutente>+<alias>@gmail.com` verrà rediretta all'account `<nomeutente>@gmail.com`.
+E' stato creato un account apposito `@albopopunict` usando un alias alla mia casella di posta GMail. Si noti che gli alias gmail esistono e non devono essere creati. Ad esempio, qualsiasi mail inviata a `<nomeutente>+<alias>@gmail.com` verrà rediretta all'account `<nomeutente>@gmail.com`. Poichè l'account IFTTT è collegato ad un'unico account twitter, ho dovuto creare un nuovo account IFTTT con lo stesso mail alias usato per l'account twitter `@ablobopunict`. Inoltre, nel content ho aggiunto il tag `#melohadettoalbopop`.
