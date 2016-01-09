@@ -28,3 +28,11 @@ IFTTT funziona bene con un feed RSS che fa da trigger alle seguenti due condizio
 
 * supera la [validazione](https://validator.w3.org/feed/);
 * contiene URL univoci nei tag `<link>`
+
+## Condividere le proprie ricette
+
+Per mostrare le ricette ad altri utenti, anche non iscritti a IFTTT, è necessario _pubblicarle_. Per pubblicare una ricetta è sufficiente andare nella pagina della ricetta nel proprio account e selezionare il pulsante Publish nel menù sulla destra. A quel punto verrà richiesto un nuovo nome per la ricetta e delle note esplicative. Inoltre IFTTT chiederà se si vogliono nascondere alcune parti della ricetta. Nel caso di ricette Telegram come quella descritta in precedenza, è opportuno nascondere la URL della chiamata HTTP al bot telegram per evitare di mostrare il token di accesso al bot, ed evitare quindi che qualcuno possa fare un uso improprio dello stesso bot.
+
+Una volta pubblicata la ricetta, questa sarà visibile tra le ricette pubblicate (selezionare in alto My Recipes e poy Publisher, terza linguetta dopo IF e DO). A partire dall'ID della ricetta pubblicata, è possibile costruire una URL per condividere la stessa: `http://ifttt.com/recipes/<ID>` .
+Ad esempio, la URL della mia ricetta per pubblicare gli aggiornamenti dell'Albo UniCT su Telegram è _[http://ifttt.com/recipes/371123](http://ifttt.com/recipes/371123)_ -
+
