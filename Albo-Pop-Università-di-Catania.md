@@ -43,11 +43,13 @@ Per creare il bot telegram necessario ho seguito la guida [https://core.telegram
 E' stato necessario modificare il body del messaggio inviato a telegram dal maker channel aggiungendo il corpo dell'item rss poichè nel feedil titolo di ogni entry contiene solo il numero dell'avviso.
 `chat_id=@albounict&text= {{EntryTitle}} {{EntryUrl}}{{EntryContent}}`
 
-La ricetta IFTTT ha id 31908607.
+Ricetta IFTTT: [http://ifttt.com/recipes/371123](Publish on Telegram new AlboPopUnict items) ha id 31908607.
 
 ## Diffusione su Facebook
 
 Una analoga ricetta è stata creata per inviare le notifiche sulla apposita pagina facebook [https://www.facebook.com/albopopunict](Albo POP Unict). Il maker channel è identico a quello usato per la ricetta relativa a telegram, mentre per l'action channel ne ho usato uno di tipo Facebook Pages.
+
+Ricetta IFTTT:[Publish on a Facebook Page new AlboPopUnict items](http://ifttt.com/recipes/371128)
 
 ## Diffusione su IRC
 
