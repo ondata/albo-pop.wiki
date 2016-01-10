@@ -23,7 +23,7 @@ La ricetta IFTTT va preparata come sotto:
 
 ![](http://i.imgur.com/srx8bji.png)
 
-## Note
+### Note
 IFTTT funziona bene con un feed RSS che fa da trigger alle seguenti due condizioni:
 
 * supera la [validazione](https://validator.w3.org/feed/);
