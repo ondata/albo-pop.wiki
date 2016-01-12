@@ -1,4 +1,5 @@
 * [Kimonolabs](Kimonolabs)
+ * [modify results](./Kimono:-modify-results)
 * [IFTTT](IFTTT)
 * [Gdrive](Gdrive)
 * [XPath Helper](XPath Helper)
