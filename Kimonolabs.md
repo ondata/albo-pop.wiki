@@ -59,8 +59,8 @@ a questo compliant
   for(var key in data.results.collection1){
     var str = data.results.collection1[key].title.href;
 
-    var sub1 = str.replace("=", "%3D");
-    var sub2 = sub1.replace("&", "%26");
+    var sub1 = str.replace(/=/g, "%3D");
+    var sub2 = sub1.replace(/&/g, "%26");
     
     var newtitle = {
     "href": sub2,
