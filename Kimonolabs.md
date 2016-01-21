@@ -41,3 +41,33 @@ function transform(data) {
 Quando si modifica un'API tramite funzione bisogna fare attenzione ad usare l'URL RSS corretto, e non quello modificato
 
 ![](https://i.imgur.com/yY6jp3Q.png)
+
+## Applicare l'URL encoding agli URL, per essere compliant con Telegram
+
+Ad alcuni URL inviati a un Channel Telegram è necessario applicare l'encoding dei caratteri. Nella gran parte dei casi basta sostituire caratteri come `=` e `&` rispettivamente con `%3D` e `%26`.
+
+Ad esempio con la funzione di sotto si passa da un URL non compliant per l'invio a un channel Telegram 
+
+    http://www.comuneagira.gov.it/component/chronoforms5/?chronoform=atti_vista&gcb=5349
+
+a questo compliant
+
+    http://www.comuneagira.gov.it/component/chronoforms5/?chronoform%3Datti_vista%26gcb=5349
+
+```javascript
+//  questa funziona fa in loop un trova e sostituisci nella proprietà title.href
+  for(var key in data.results.collection1){
+    var str = data.results.collection1[key].title.href;
+
+    var sub1 = str.replace("=", "%3D");
+    var sub2 = sub1.replace("&", "%26");
+    
+    var newtitle = {
+    "href": sub2,
+    "text": data.results.collection1[key].title.text 
+    }
+
+    data.results.collection1[key].title = newtitle;
+    
+  }
+```
