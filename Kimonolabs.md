@@ -46,11 +46,11 @@ Quando si modifica un'API tramite funzione bisogna fare attenzione ad usare l'UR
 
 Ad alcuni URL inviati a un Channel Telegram è necessario applicare l'encoding dei caratteri. Nella gran parte dei casi si tratta di sostituire caratteri come `=` e `&` rispettivamente con `%3D` e `%26`.
 
-Ad esempio con la funzione di sotto si passa da, un URL **non compliant** per l'invio a un channel Telegram 
+Ad esempio con la funzione di sotto si passa da, un URL **non compliant** per l'invio a un channel Telegram come questo
 
     http://www.comuneagira.gov.it/component/chronoforms5/?chronoform=atti_vista&gcb=5349
 
-a questo **compliant**
+a uno **compliant** come quest'altro
 
     http://www.comuneagira.gov.it/component/chronoforms5/?chronoform%3Datti_vista%26gcb=5349
 
