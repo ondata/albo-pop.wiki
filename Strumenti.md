@@ -3,3 +3,4 @@
 * [IFTTT](IFTTT)
 * [Gdrive](Gdrive)
 * [XPath Helper](XPath Helper)
+* [Zapier](Zapier)
