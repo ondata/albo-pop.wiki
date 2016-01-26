@@ -24,3 +24,5 @@ Per ogni comune la struttura seguita è:
     **Autore**: (nome che linka all'account Twitter o sito personale)
 
 Scrivendo l'elenco in markdown fare attenzione a punti e virgola e punto finale per una corretta impaginazione.
+
+Un **esempio** è questo file del Comune di Bondeno: [https://raw.githubusercontent.com/aborruso/albo-pop/gh-pages/_comune/bondeno.md](https://raw.githubusercontent.com/aborruso/albo-pop/gh-pages/_comune/bondeno.md)
