@@ -29,3 +29,6 @@ Zapier, gratuito per 5 azioni e per tot check mensili, va configurato:
 ![terzo-passaggio-zapier](http://s23.postimg.org/j2tsk35q3/Schermata_2016_01_26_alle_13_10_33.png)
 
 ![ultimo-passaggio](http://s27.postimg.org/8hq707nhf/Schermata_2016_01_26_alle_13_10_42.png)
+
+Unico neo. Nel Trigger controllo se c'è una variazione nello sheet. Quindi capita che se varia solo una riga, vengono inviate N righe uguali a quelle inviate nel precedente trigger. Gli albi di solito cambiano massivamente per tutti gli inserimenti, per cui in pratica ho visto che al max 1-2 recors vengono ripetuti.
+Si potrebbe scegliere di controllare solo un nuovo record (row) in coda, ma in questo caso non funzionerebbe. In altri casi (come EsciLaricetta) dove il google sheet viene aggiornato da inserimento in un google Form, invece va benissimo.
