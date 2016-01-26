@@ -2,8 +2,7 @@
 
 I files sono scritti in [Markdown](https://daringfireball.net/projects/markdown/). 
 
-Per aggiungere un nuovo comune è sufficiente creare una nuovo file il cui nome sarà "comune.md"
-L'header da inserire prima del file contiene il layout del e il titolo della pagina, ad esempio: 
+Per aggiungere un nuovo comune è sufficiente creare una nuovo file il cui nome sarà "comune.md". L'header da inserire prima del file contiene il layout del e il titolo della pagina, ad esempio: 
 
     ---
     layout: comune
@@ -23,6 +22,6 @@ Per ogni comune la struttura seguita è:
      
     **Autore**: (nome che linka all'account Twitter o sito personale)
 
-Scrivendo l'elenco in markdown fare attenzione a punti e virgola e punto finale per una corretta impaginazione.
+Scrivendo l'elenco puntato in markdown (quello di sopra) fare attenzione ai punto e virgola e punto finale per una corretta impaginazione.
 
 Un **esempio** è questo file del Comune di Bondeno: [https://raw.githubusercontent.com/aborruso/albo-pop/gh-pages/_comune/bondeno.md](https://raw.githubusercontent.com/aborruso/albo-pop/gh-pages/_comune/bondeno.md)
