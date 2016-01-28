@@ -9,3 +9,5 @@
 [Comunicazione](Comunicazione)
 
 [Documenti utili](Documenti-utili-(modelli,-ecc...))
+
+[Note legali] (Note legali)
