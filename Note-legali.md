@@ -6,8 +6,6 @@ Nella descrizione di AlboPop - sia che si tratti di canale Telegram, di pagina F
 
 Vedi esempi:
 
-Canale Telegram: [@AlboPretorioAltavillaMilicia](https://telegram.me/AlboPretorioAltavillaMilicia)
-
-Pagina Facebook: [AlboPopCampobelloDiLicata](https://www.facebook.com/AlboPopCampobelloDiLicata/info/?tab=page_info)
-
-Account Twitter: [@AlboPopMilicia](https://twitter.com/AlboPopMilicia)
+* Canale Telegram: [@AlboPretorioAltavillaMilicia](https://telegram.me/AlboPretorioAltavillaMilicia)
+* Pagina Facebook: [AlboPopCampobelloDiLicata](https://www.facebook.com/AlboPopCampobelloDiLicata/info/?tab=page_info)
+* Account Twitter: [@AlboPopMilicia](https://twitter.com/AlboPopMilicia)
