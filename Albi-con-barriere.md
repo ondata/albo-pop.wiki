@@ -2,5 +2,5 @@
 
 ## Enna
 
-- [] assenza di URL univoci per singolo post
-- [] assenza di URL univoci per singola pagina di post
+- [x] assenza di URL univoci per singolo post
+- [X] assenza di URL univoci per singola pagina di post
