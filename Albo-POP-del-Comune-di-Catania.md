@@ -9,3 +9,4 @@ L'albo pretorio del comune di Catania è accessibile alla pagina web [http://www
 `http://www.comune.catania.gov.it/EtnaInWeb/AlboPretorio.nsf/Web%20Ricerca?OpenForm&AutoFramed`
 
 specificando il campo `__Click` con valore 0 e il campo `Anno` con valore l'anno di interesse.
+
