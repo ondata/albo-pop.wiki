@@ -10,3 +10,11 @@ L'albo pretorio del comune di Catania è accessibile alla pagina web [http://www
 
 specificando il campo `__Click` con valore 0 e il campo `Anno` con valore l'anno di interesse.
 
+## Estrarre i Dati dall'Albo
+
+La pagina HTML così ottenuta contiene un'unica tabella. Ogni riga della tabella descrive un elemento dell'albo, ad esclusione della prima che contiene le intestazioni delle colonne. Più in dettaglio, ogni riga della tabella contiene i seguenti elementi relativi all'avviso cui si riferisce:
+1. la prima cella contiene una immagine, non rilevante ai nostri fini;
+2. la seconda indica il numero di repertorio (anno e numero avviso), a questo è collegata una pagina di dettaglio dell'avviso;
+3. la terza cella contiene anch'essa una immagine non rilevante;
+4. la quarta indica la tipologia dell'avviso;
+5. infine la quinta contiene il mittente e la descrizione (breve) dell'avviso.
