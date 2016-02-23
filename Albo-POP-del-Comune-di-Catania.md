@@ -18,3 +18,8 @@ La pagina HTML così ottenuta contiene un'unica tabella. Ogni riga della tabella
 3. la terza cella contiene anch'essa una immagine non rilevante;
 4. la quarta indica la tipologia dell'avviso;
 5. infine la quinta contiene il mittente e la descrizione (breve) dell'avviso.
+
+#Feed Rss
+Il feed RSS viene generato in automatico eseguendo una richiesta di tutti gli atti dell'anno corrente. 
+Esso è disponibile alla URL `http://dev.opendatasicilia.it/albopopct/alboct2RSS.php`.
+I sorgenti si trovano nella sottodirectory `code/catania` e `code/RSS`. 
