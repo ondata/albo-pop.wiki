@@ -5,3 +5,5 @@
 * [XPath Helper](XPath Helper)
 * [Zapier](Zapier)
 * [cURL](cURL)
+* RSS
+ * [Thunderbird](ThunderbirdRSS)
