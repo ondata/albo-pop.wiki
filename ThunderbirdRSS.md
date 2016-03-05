@@ -1,3 +1,7 @@
 # Gestire i feed RSS con Thunderbird
 
 [Thunderbird](https://www.mozilla.org/en-US/thunderbird/) nasce prevalentemente come client di posta elettronica. Tuttavia integra svariate altre features relative alla comunicazione, tra cui la gestione delle chat e l'aggregazione di feed RSS. La gestione dei feed RSS è disponibile selezionando la voce `Blogs & News Feeds` nella sezione di sinistra, subito sotto i vari account di posta configurati. Per importare ed iniziare un nuovo feed, cliccare sulla voce `Manage Subscriptions` che sarà presente nella schermata principale, una volta selezionato `Blogs & News Feeds`. A questo punto si apre una nuova finestra nella quale è sufficiente digitare la URL del feed di interesse nella casella Feed URL. Fatto questo si avvierà l'importazione del feed, che poi comparirà sotto la cartella `Blogs & News Feeds`.
+
+## Filtrare solo i messaggi di proprio interesse
+
+Una delle funzionalità di Thunderbird è di permettere la definizione di filtri per redirigere tutti i messaggi che soddisfino determinate caratteristiche all'interno di una specifica cartella. Questa funzionalità è disponibile anche nel caso di elementi nei feed RSS, che vengono gestiti a tutti gli effetti come messaggi. Per selezionare in un albo solo i messaggi che contengano ad esempio delle parole chiave si può procedere come segue: TODO write me 
