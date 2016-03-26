@@ -7,3 +7,4 @@
 * [cURL](cURL)
 * RSS
  * [Thunderbird](ThunderbirdRSS)
+ * [Internet Explorer](IExplorerRSS)
