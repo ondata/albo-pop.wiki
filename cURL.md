@@ -7,5 +7,7 @@ curl -X POST "https://api.telegram.org/bot[TOKEN_DEL_BOT]/sendMessage" -d "chat_
 
 ## Ricevere uno short URL da bit.ly
 
-    https://api-ssl.bit.ly/v3/shorten?access_token=YOUR_OAUTH_TOKEN&longUrl=http://156.54.128.62/sgjato/mc/mc_p_dettaglio.php?id_pubbl=1765&format=txt
+    curl https://api-ssl.bit.ly/v3/shorten?access_token=YOUR_OAUTH_TOKEN&longUrl=http://156.54.128.62/sgjato/mc/mc_p_dettaglio.php?id_pubbl=1765&format=txt
+
+Restituirà l'URL breve http://bit.ly/1UQC149
 
