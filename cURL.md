@@ -11,5 +11,5 @@ curl -X POST "https://api.telegram.org/bot[TOKEN_DEL_BOT]/sendMessage" -d "chat_
 
 Restituirà l'URL breve http://bit.ly/1UQC149
 
-Il token si può generare da qui https://bitly.com/a/oauth_apps
+Il **token** si può generare da qui https://bitly.com/a/oauth_apps
 
