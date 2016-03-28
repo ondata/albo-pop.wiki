@@ -4,9 +4,15 @@ La creazione di un albo pop parte sempre dalla generazione di un feed RSS a part
 
 [[https://github.com/aborruso/albo-pop/blob/master/images/esempi/albosocial_fig1.png|alt=un item albo pop comune di catania]]
 
-Viene evidenziata la url che rimanda appunto ad una pagina web sul sito del comune e che riporta l'avviso.
+Nella figura è evidenziata evidenziata la url che rimanda appunto ad una pagina web dell'avviso sul sito del comune, riportata nella figura sotto.
 
 [[https://github.com/aborruso/albo-pop/blob/master/images/esempi/albosocial_fig2.png|alt=avviso sul sito del comune di Catania]]
+
+Gli albi pop _social_ nascono per favorire la condivisione degli avvisi degli albi pretori sui social network. Questa funzionalità viene implementata rimandando non all'avviso originale, ma ad una pagina web creata _ad-hoc_ che riporta si l'avviso originale, ed un collegamento a questo, ma offre in più dei pulsanti per la condivisione.
+
+[[https://github.com/aborruso/albo-pop/blob/master/images/esempi/albosocial_fig3.png|alt=avviso sull'albo pop del comune di Catania]]
+
+
 
 
 
