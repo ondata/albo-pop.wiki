@@ -12,6 +12,8 @@ Gli albi pop _social_ nascono per favorire la condivisione degli avvisi degli al
 
 [[https://github.com/aborruso/albo-pop/blob/master/images/esempi/albosocial_fig3.png|alt=avviso sull'albo pop del comune di Catania]]
 
+Si noti che le pagine degli avvisi generate negli albi social possono essere facilmente personalizzate al fine di veicolare anche altre informazioni, accessibili attraverso i social network. Nella pagina dell'albo pop del comune di Catania, ad esempio, sono stati riportati link al progetto [albo pop](http://albopop.it), al gruppo di lavoro che ha realizzato l'albo e all'evento dell'aperitivo pop, nel quale l'albo in questione verrà approfondito.
+
 
 
 
