@@ -1,3 +1,5 @@
 # Gestire i feed RSS con Internet Explorer
 
 Internet Explorer è un browser web realizzato da Microsoft e disponibile su tutte le installazioni dei sistemi operativi della famiglia windows. In questa guida vederemo come utilizzare Internet Explorer per gestire i feed RSS forniti da tutti gli albi POP in maniera tale da poter ricevere notifiche sul proprio PC con sistema operativo  windows. La presente guida è specifica per Windows 10 e basata sul documento [Use RSS feeds in Internet Explorer](http://windows.microsoft.com/en-US/internet-explorer/use-rss-feeds#ie=ie-10).
+
+Quando si visita un feed RSS usando internet explorer, il contenuto del feed viene mostrato opportunamente formattato. Inoltre, nel riquadro in alto il browser mostra le informazioni generali ed feed ed un pulsante _Sottoscrizione al feed_. Cliccando questo pusante viene data la possibilità di aggiungere il feed ai preferiti, eventualmente in una sottocartella. Da quell momento, il feed sarà disponibile nella sezione _Preferiti_ del browser, contrassegnata con una stella posta in alto a destra nella finestra del browser.
