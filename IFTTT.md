@@ -16,7 +16,7 @@ Prima di creare la ricetta è necessario:
 La ricetta IFTTT va preparata come sotto:
 
 1. l'**URL** del feed **RSS** sorgente;
-2. l'**URL** della "**chiamata**" web che verrà eseguita da Maker, che ha una struttura di questo tipo https://api.telegram.org/bot174001122:AAREGg7eLdt8VqIVFTdNhH3mpLCvPgnerDM/sendMessage, dove **174001122:AAREGg7eLdt8VqIVFTdNhH3mpLCvPgnerDM** e il token del bot che vorrete usare;
+2. l'**URL** della "**chiamata**" web che verrà eseguita da Maker, che ha una struttura di questo tipo https://api.telegram.org/bot174001122:AAREGg7eLdt8VqIVFTdNhH3mpLCvPgnerDM/sendMessage, dove **174001122:AAREGg7eLdt8VqIVFTdNhH3mpLCvPgnerDM** è il token del bot che vorrete usare;
 3. il **metodo** da usare è ` POST `;
 4. il **Content Type** da scegliere è ` application/x-www-form-urlencoded `;
 5. il **corpo del messaggio** ha questa struttura tipo chat_id=@IlMioCanale&text= {{EntryTitle}} {{EntryUrl}}, dove il IlMioCanale è la parte finale dell'URL pubblico del canale. In "https://telegram.me/comunepalermonews" sarebbe "comunepalermonews".
