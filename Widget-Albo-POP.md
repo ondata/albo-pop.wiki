@@ -7,6 +7,6 @@ Per inserire un widget Albo POP è possibile utilizzare la libreria [rss-tools](
     <html>
       <head>
         <title>Albo POP Widget Example</title>
-        <script type="text/javascript" src="http://www.opendatahacklab.org/rss-tools/js/rss-tools.js"></script>
+        *<script type="text/javascript" src="http://www.opendatahacklab.org/rss-tools/js/rss-tools.js"></script>*
       </head>
     ...
