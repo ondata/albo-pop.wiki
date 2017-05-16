@@ -11,3 +11,12 @@ Per inserire un widget Albo POP è possibile utilizzare la libreria [rss-tools](
     <link rel="stylesheet" type="text/css" href="http://opendatahacklab.org/commons/css/albopopwidget.css" />
 
 Eseguite queste operazioni preliminari, è necessario definire all'interno della propria pagina web un _container_ che conterrà l'avviso da mostrare. Tale container può essere un qualsiasi elemento HTML di tipo contanier, alcuni esempi sono `div`,`article` e `section`. È importante che per il container venga dichiarato un _id_. Per i meno esperti ricordiamo che l'id di un elemento in un documento HTML (e quindi XML) è una stringa che caratterizza univocamente l'elemento all'interno del documento, quindi non devono esistere due elementi con lo stesso id all'interno dello stesso documento.
+
+Se si utilizza lo stile css di albo pop widget visto prima, è importante inserire un elemento _header_ all'interno di questo contanier, che sarà il titoletto del widget. All'interno dell'header potere usare il livello di intestazione appropriato (`h1`,`h2`,`h3`, ...) per la vostra pagina web, oppure non usare ulteriori tag di interstazione. L'esempio che segue mostra un container con `id` albopopwidget ed una intestazione che punta a questa pagina wiki. L'utilizzo di questa intestazione è incoraggiato per diffondere l'uso del widget ed è da me (Cristiano Longo) ritenuto sufficiente per assolvere agli oneri di attribuzione.
+
+    <div id="albopopwidget">
+      <header>
+        <a href="https://github.com/aborruso/albo-pop/wiki/Widget-Albo-POP">Albo POP Widget</a>
+      </header>
+    </div>		
+  
