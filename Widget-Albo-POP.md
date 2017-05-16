@@ -6,7 +6,7 @@ Per inserire un widget Albo POP è possibile utilizzare la libreria [rss-tools](
 
     <script type="text/javascript" src="http://www.opendatahacklab.org/rss-tools/js/rss-tools.js"></script>
 
-E` disponibile anche uno _stile css_ ufficiale per i widget albo pop all'indirizzo `http://opendatahacklab.org/commons/css/albopopwidget.css`, che è possibile comunque modificare senza restrizioni seguendo le istruzioni indicate nelle sezioni seguenti. L'importazione di stili esterni in pagine web deve essere posta necessariamente nell'elemento `head`come segue
+É disponibile anche uno _stile css_ ufficiale per i widget albo pop all'indirizzo `http://opendatahacklab.org/commons/css/albopopwidget.css`, che è possibile comunque modificare senza restrizioni seguendo le istruzioni indicate nelle sezioni seguenti. L'importazione di stili esterni in pagine web deve essere posta necessariamente nell'elemento `head`come segue
 
     <link rel="stylesheet" type="text/css" href="http://opendatahacklab.org/commons/css/albopopwidget.css" />
 
