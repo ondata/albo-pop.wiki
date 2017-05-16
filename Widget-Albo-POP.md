@@ -20,4 +20,8 @@ Se si utilizza lo stile css di albo pop widget visto prima, è importante inseri
       </header>
     </div>		
   
-Infine è necessario _riempire_ questo container con le informazioni provenienti dal feed RSS dell'albo. A questo fine si usa la funzione `drawRssWitdget(rssurl, widgetid)` fornita dalla libreria rss-tools. Il primo parametro è l'indirizzo del feed RSS dell'albo. Per ogni albo pop questa informazione è indicata nella pagina dell'albo all'interno del sito [albopop.it](http://albopop.it)
+Infine è necessario _riempire_ questo container con le informazioni provenienti dal feed RSS dell'albo. A questo fine si usa la funzione `drawRssWitdget(rssurl, widgetid)` fornita dalla libreria rss-tools. Il primo parametro è l'indirizzo del feed RSS dell'albo. Per ogni albo pop questa informazione è indicata nella pagina dell'albo all'interno del sito [albopop.it](http://albopop.it). Il secondo parametro è invece l'`id` del container che abbiamo inserito in precedenza per accogliere l'avviso. L'esecuzione dello script è opportuno che sia _deferita_ (attributo `defer` nel tag script) così da non rallentare il caricamento della pagina, e può essere piazzata in qualsiasi parte della pagina. Riportiamo nel seguito un frammento che popola il container con `id` albopopwidget visto prima con un avviso dall'albo dell'Università di Catania. Si noti che `http://dev.opendatasicilia.it/albopop/unict/unict2RSS.php` è la URL del feed dell'albo pop dell'Università di Catania, e deve essere sostituito nel caso in cui si vogliano mostrare avvisi da altri feed.
+
+    <script type="text/javascript" defer>
+      drawRssWitdget("http://dev.opendatasicilia.it/albopop/unict/unict2RSS.php", "albopopwidget");
+    </script>	
