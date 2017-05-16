@@ -28,14 +28,14 @@ Infine è necessario _riempire_ questo container con le informazioni provenienti
 
 Per concludere riportiamo un esempio completo di pagina html che include un widget albo pop collegato al feed dell'Università di Catania
 
-  <html>
-    <head>
-      <title>Test Albo POP Widget</title>
-      <!-- si imposta lo stile per il widget -->
-      <link rel="stylesheet" type="text/css" href="http://opendatahacklab.org/commons/css/albopopwidget.css" />
-      <!-- si importa la libreria per tracciarlo -->
-      <script type="text/javascript" src="http://www.opendatahacklab.org/rss-tools/js/rss-tools.js"></script>
-    </head>
+    <html>
+      <head>
+        <title>Test Albo POP Widget</title>
+        <!-- si imposta lo stile per il widget -->
+        <link rel="stylesheet" type="text/css" href="http://opendatahacklab.org/commons/css/albopopwidget.css" />
+        <!-- si importa la libreria per tracciarlo -->
+        <script type="text/javascript" src="http://www.opendatahacklab.org/rss-tools/js/rss-tools.js"></script>
+      </head>
     <body>
       <h1>Albo POP Widget Test Page</h1>
       <!-- qui viene definito il container che accogliera' l'avviso -->
