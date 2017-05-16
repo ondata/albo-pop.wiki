@@ -10,3 +10,4 @@ Per inserire un widget Albo POP è possibile utilizzare la libreria [rss-tools](
 
     <link rel="stylesheet" type="text/css" href="http://opendatahacklab.org/commons/css/albopopwidget.css" />
 
+Eseguite queste operazioni preliminari, è necessario definire all'interno della propria pagina web un _container_ che conterrà l'avviso da mostrare. Tale container può essere un qualsiasi elemento HTML di tipo contanier, alcuni esempi sono `div`,`article` e `section`. È importante che per il container venga dichiarato un _id_. Per i meno esperti ricordiamo che l'id di un elemento in un documento HTML (e quindi XML) è una stringa che caratterizza univocamente l'elemento all'interno del documento, quindi non devono esistere due elementi con lo stesso id all'interno dello stesso documento.
