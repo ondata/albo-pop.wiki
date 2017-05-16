@@ -1,7 +1,14 @@
-Questa pagina è In Costruzione.
+Introduzione
+============
 
-Il _Widget Albo POP_ è un elemento da inserire all'interno di pagine web per mostrare avvisi provenienti da un albo pop o da un qualsiasi altro feed RSS. In particolare, ad ogni visualizzazione o refresh della pagina verrà mostrato un avviso selezionato casualmente dall'albo al quale è collegato il widget. 
+Il _Widget Albo POP_ è un elemento da inserire all'interno di pagine web per mostrare avvisi provenienti da un albo pop o da un qualsiasi altro feed RSS. In particolare, ad ogni visualizzazione o refresh della pagina verrà mostrato un avviso selezionato casualmente dall'albo al quale è collegato il widget. Questa guida contiene tutte le istruzioni per inserire un widget albo pop sul proprio sito. La sezione _Guida Veloce_ mostra semplicemente il codice da inserire nel proprio sito in maniera un po _sporca_, mentre la sezioen _Guida Dettagliata_ spiega in maniera più dettagliata i vari passaggi da effettuare ed è utile soprattutto a chi vuole personalizzare la visualizzazione del widget sul proprio sito.
 
+Guida Veloce
+============
+Un widget albo pop deve essere collegato ad un feed RSS. Nelle pagine dei vari albi presenti sul sito [albopop.it](http://albopop.it) per goni albo è indicato il corrispondente feed RSS. Ad esempio nella pagina dell'[albo pop dell'Università di Catania](http://albopop.it/altrepa/unict/)
+
+Guida Dettagliata
+=================
 Per inserire un widget Albo POP è possibile utilizzare la libreria [rss-tools](https://github.com/opendatahacklab/rss-tools) realizzata dall'[opendatahacklab](http://www.opendatahacklab.org). Per utilizzare questa libreria è necessario importarla dalla URL `http://www.opendatahacklab.org/rss-tools/js/rss-tools.js`. Solitamente questa operazione viene effettuata all'interno dell'elemento `head` inserendo la riga seguente:
 
     <script type="text/javascript" src="http://www.opendatahacklab.org/rss-tools/js/rss-tools.js"></script>
