@@ -20,3 +20,4 @@ Se si utilizza lo stile css di albo pop widget visto prima, è importante inseri
       </header>
     </div>		
   
+Infine è necessario _riempire_ questo container con le informazioni provenienti dal feed RSS dell'albo. A questo fine si usa la funzione `drawRssWitdget(rssurl, widgetid)` fornita dalla libreria rss-tools. Il primo parametro è l'indirizzo del feed RSS dell'albo. Per ogni albo pop questa informazione è indicata nella pagina dell'albo all'interno del sito [albopop.it](http://albopop.it)
