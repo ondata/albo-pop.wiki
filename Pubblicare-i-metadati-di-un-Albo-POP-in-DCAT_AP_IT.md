@@ -118,3 +118,12 @@ DCAT fornisce delle funzionalità per indicare l'area geografica di riferimento 
     ...
     </dcat:Dataset>
 
+Si noti inoltre che il codice istat (nel caso di un comune, nell'esempio quello del comune di Bagheria 082006) viene utilizzato per formare la URL della istanza di _Location_. Questa è una soluzione provvisoria per tenere traccia comunque di questa informazione.
+
+# Parole Chiave e Contatti
+
+TODO
+
+# Catalogo
+
+TODO
