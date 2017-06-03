@@ -22,12 +22,13 @@ Ogni albo pop viene visto come un dataset, derivato dall'albo pretorio ufficiale
     ...
     </dcat:Dataset>
 
-Titolo e descrizione riportano il nome della pubblica amministrazione, ma esplicitano anche che non si tratta di un dataset fornito dalla pubblica amministrazione stessa bensì di un albo pop.
+Titolo e descrizione riportano il nome della pubblica amministrazione, ma esplicitano anche che non si tratta di un dataset fornito dalla pubblica amministrazione stessa bensì di un albo pop. Inoltre, come _landingPage_ non indichiamo una pagina sul sito della pubblica amministrazione ma la pagina della pubblic amministrazione sul sito di Albo POP.
 
     <dcat:Dataset rdf:about="http://albopop.it/pa/c_a546/dataset">
     ...
       <dct:title>AlboPOP - Comune - Bagheria</dct:title>
       <dct:description>*non ufficiale* RSS feed dell'Albo Pretorio del Comune di Bagheria</dct:description>
+      <dcat:landingPage rdf:resource="http://albopop.it/comune/bagheria/"/>                
     ...
     </dcat:Dataset>
 
@@ -41,7 +42,7 @@ Come tema del dataset è stato scelto _Governo e settore pubblico_ tra quelli in
     ...
     </dcat:Dataset>
 
-Infine, tra i metadati generali indichiamo con la proprietà _issued_ la data di rilascio dell'albo pop. Attenzione, questa data non riguarda la pagina ufficiale dell'albo pretorio ma è la data in cui è stato reso disponibile e pubblicizzato sul sito di albo pop il feed RSS.
+Tra i metadati generali indichiamo con la proprietà _issued_ la data di rilascio dell'albo pop. Attenzione, questa data non riguarda la pagina ufficiale dell'albo pretorio ma è la data in cui è stato reso disponibile e pubblicizzato sul sito di albo pop il feed RSS.
 
     <dcat:Dataset rdf:about="http://albopop.it/pa/c_a546/dataset">
     ...
