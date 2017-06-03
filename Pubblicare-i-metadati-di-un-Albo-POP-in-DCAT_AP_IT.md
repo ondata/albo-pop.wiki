@@ -99,3 +99,22 @@ L'autore dell'albo POP (chi ha sviluppato e messo su lo scraper e il convertitor
       </dcat:publisher>
     ...
     </dcat:Dataset>
+
+# Georeferenziazione
+DCAT fornisce delle funzionalità per indicare l'area geografica di riferimento del dataset attraverso la proprietà _dct:spatial_. In questa proposta si utilizza questa proprietà per fornire le coordinate di un punto che indichi dove la pubblica amministrazione si colloca. Ad esempio, nel caso di un comune sarebbe opportuno indicare le coordinate del municipio. Queste informazioni vengono codificate attraverso i vocabolari [ISA Programme Location Core Vocabulary (LOCN)](https://www.w3.org/ns/locn) e [Basic Geo (WGS84 lat/long) Vocabulary](https://www.w3.org/2003/01/geo/). In particolare, il vocabolario LOCN permette anche di fornire ulteriori indicazioni relative, ad esempio, all'indirizzo, che non vengono prese in considerazione nell'esempio che segue.
+
+    <dcat:Dataset rdf:about="http://albopop.it/pa/c_a546/dataset">
+    ...
+      <dct:spatial>
+        <dct:Location rdf:about="http://www.istat.it/082006">
+          <locn:geometry>
+            <locn:Geometry>
+              <geo:lat>38.07892</geo:lat>
+              <geo:long>13.51237</geo:long>
+            </locn:Geometry>
+          </locn:geometry>
+        </dct:Location>
+      </dct:spatial>
+    ...
+    </dcat:Dataset>
+
