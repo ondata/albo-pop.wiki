@@ -13,7 +13,7 @@ TODO write me
 
 Una descrizione DCAT contiene informazioni relative alle modalità di accesso ad un dataset, ma anche metainformazioni sul dataset stesso quali, ad esempio, l'autore e la data di ultima modifica. Nel caso di una rappresentazione di Albi POP abbiamo ritenuto importante segnalare le seguenti informazioni: la pubblica amministrazione cui l'albo pop fa riferimento, in termini di [codice IPA](http://indicepa.gov.it), e chi ha sviluppato, messo a disposizione e attualmente gestisce l'albo pop. Viene ovviamente riportato anche l'indirizzo del feed [RSS](https://cyber.harvard.edu/rss/) attraverso il quale accedere all'albo pop. Altre modalità di accesso agli albi (ad esempio bot Telegram) non sono state analizzate.
 
-# Metadati di un Albo POP
+# Metadati Generali
 Ogni albo pop viene visto come un dataset, derivato dall'albo pretorio ufficiale della pubblica amministrazione di riferimento, e distribuito (dopo essere stato opportunamente tradotto) in [formato RSS](https://cyber.harvard.edu/rss/). Ricordiamo che in RDF/XML ogni istanza è univocamente identificata da una URI. Nel caso di dataset in DCAT_ap_it è opportuno anche specificare un identificativo univoco testuale del dataset. In questa proposta si la URI che identifica l'albo pop, che l'idenitificativo vengono ricavati in maniera univoca dal codice IPA della pubblica amministrazione cui l'albo si riferisce. Il frammento che segue si riferisce all'albo pretorio del  
 [Comune di Bagheria](http://comune.bagheria.pa.it/), il cui codice IPA è `c_a546`.
 
@@ -50,7 +50,7 @@ Tra i metadati generali indichiamo con la proprietà _issued_ la data di rilasci
     ...
     </dcat:Dataset>
 
-# Modellare l'Albo Pretorio Ufficiale e la Pubblica Amministrazione
+# L'Albo Pretorio Ufficiale e la Pubblica Amministrazione
 
 Per indicare che il dataset è generato a partire dalla pagina web dell'albo pretorio colleghiamo questa pagina al dataset attraverso la proprietà _source_.
 La pubblica amministrazione viene indicata come responsabile dei dati attraverso la proprietà _rightsHolder_. 
@@ -66,6 +66,22 @@ La pubblica amministrazione viene rappresentata come istanza della classe _dcata
           <foaf:homepage rdf:resource="http://www.comune.bagheria.pa.it"/>
         </dcatapit:Agent>
       </dct:rightsHolder>
-    ....
+    ...
     </dcat:Dataset>
 
+# Il Feed RSS e il suo Autore
+
+Come detto in precedenza, il feed RSS viene visto come una _distribution_ dell'albo pop. Per completezza ricordiamo che, per alcuni albi pop, esistono altre modalità oltre la pagina web ed il feed RSS per accedere agli avvisi, ad esempio un canale telegram dedicato. Queste modalità non vengono esaminate in questo documento. La URL dell'istanza di _dcat:Distribuition_ viene generata a partire dal codice IPA, e all'interno della distribution viene indicato l'indirizzo del feed RSS e il tipo mime dello stesso _applications/rss+xml_. Inoltre viene specificata la licenza _libera_ [Creative Commons Attribuzione 4.0](https://creativecommons.org/licenses/by/4.0/) che noi consigliamo caldamente.
+
+    <dcat:Dataset rdf:about="http://albopop.it/pa/c_a546/dataset">
+    ...
+      <dcat:distribution>
+        <dcat:Distribution rdf:about="http://albopop.it/pa/c_a546/rss">
+          <dct:title>AlboPOP - Comune - Bagheria - RSS</dct:title>
+          <dcat:accessURL rdf:resource="http://feeds.feedburner.com/BagheriaAlboPretorio"/>
+          <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+          <dcat:mediaType>applications/rss+xml</dcat:mediaType>
+        </dcat:Distribution>
+      </dcat:distribution>
+    ...
+    </dcat:Dataset>
