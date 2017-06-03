@@ -6,6 +6,9 @@ Si ricorda che DCAT e DCAT_ap_it sono vocabolari [RDF](https://www.w3.org/RDF/).
 
 Inoltre molte scelte di disegno sono state mutuate dalle [specifiche dei feed RSS di Albo POP](http://albopop.it/specs/).
 
+# Namespaces
+TODO write me
+
 # Elementi Caratterizzanti di un Albo POP
 
 Una descrizione DCAT contiene informazioni relative alle modalità di accesso ad un dataset, ma anche metainformazioni sul dataset stesso quali, ad esempio, l'autore e la data di ultima modifica. Nel caso di una rappresentazione di Albi POP abbiamo ritenuto importante segnalare le seguenti informazioni: la pubblica amministrazione cui l'albo pop fa riferimento, in termini di [codice IPA](http://indicepa.gov.it), e chi ha sviluppato, messo a disposizione e attualmente gestisce l'albo pop. Viene ovviamente riportato anche l'indirizzo del feed [RSS](https://cyber.harvard.edu/rss/) attraverso il quale accedere all'albo pop. Altre modalità di accesso agli albi (ad esempio bot Telegram) non sono state analizzate.
@@ -40,6 +43,28 @@ Come tema del dataset è stato scelto _Governo e settore pubblico_ tra quelli in
 
 Infine, tra i metadati generali indichiamo con la proprietà _issued_ la data di rilascio dell'albo pop. Attenzione, questa data non riguarda la pagina ufficiale dell'albo pretorio ma è la data in cui è stato reso disponibile e pubblicizzato sul sito di albo pop il feed RSS.
 
+    <dcat:Dataset rdf:about="http://albopop.it/pa/c_a546/dataset">
+    ...
       <dct:issued rdf:datatype="&xsd;date">2017-01-01</dct:issued>
     ...
     </dcat:Dataset>
+
+# Modellare l'Albo Pretorio Ufficiale e la Pubblica Amministrazione
+
+Per indicare che il dataset è generato a partire dalla pagina web dell'albo pretorio colleghiamo questa pagina al dataset attraverso la proprietà _source_.
+La pubblica amministrazione viene indicata come responsabile dei dati attraverso la proprietà _rightsHolder_. 
+La pubblica amministrazione viene rappresentata come istanza della classe _dcatapit:Agent_. Come indicato nella pagina [Soggetto o Organizzazione](http://linee-guida-cataloghi-dati-profilo-dcat-ap-it.readthedocs.io/it/latest/organizzazione.html) delle linee guida dcat_ap_it. Inoltre il codice IPA concorre alla creazione della URL che identifica l'individuo che rappresenta la pubblica amministrazione nell'ontologia. Oltre all'identificativo, della pubblica amministrazione vengono indicati il nome ed il sito web. Queste informazioni in realtà sono già disponibili nel registro IPA la necessità della loro presenza qui necessita di essere investigata ulteriormente.
+
+    <dcat:Dataset rdf:about="http://albopop.it/pa/c_a546/dataset">
+    ...
+      <dct:source rdf:resource="http://comune.bagheria.pa.it/albo-pretorio/albo-pretorio-online/"/>
+      <dct:rightsHolder>
+        <dcatapit:Agent rdf:about="http://albopop.it/pa/c_a546/agent">
+          <dct:identifier>c_a546</dct:identifier>
+          <foaf:name xml:lang="it">Comune di Bagheria</foaf:name>
+          <foaf:homepage rdf:resource="http://www.comune.bagheria.pa.it"/>
+        </dcatapit:Agent>
+      </dct:rightsHolder>
+    ....
+    </dcat:Dataset>
+
