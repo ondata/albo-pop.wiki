@@ -17,3 +17,10 @@ Ogni albo pop viene visto come un dataset, derivato dall'albo pretorio ufficiale
     <dcat:Dataset rdf:about="http://albopop.it/pa/c_a546/dataset">
       <dct:identifier>albopop:c_a546</dct:identifier>
     ...
+
+Titolo e descrizione riportano il nome della pubblica amministrazione, ma esplicitano anche che non si tratta di un dataset fornito dalla pubblica amministrazione stessa bensì di un albo pop.
+
+    ...
+      <dct:title>AlboPOP - Comune - Bagheria</dct:title>
+      <dct:description>*non ufficiale* RSS feed dell'Albo Pretorio del Comune di Bagheria</dct:description>
+    ...
