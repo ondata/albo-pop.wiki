@@ -8,6 +8,12 @@ Inoltre molte scelte di disegno sono state mutuate dalle [specifiche dei feed RS
 
 # Elementi Caratterizzanti di un Albo POP
 
-Una descrizione DCAT contiene informazioni relative alle modalità di accesso ad un dataset, ma anche metainformazioni sul dataset stesso quali, ad esempio, l'autore e la data di ultima modifica. Nel caso di una rappresentazione di Albi POP abbiamo ritenuto importante segnalare le seguenti informazioni: la pubblica amministrazione cui l'albo pop fa riferimento, in termini di [codice IPA](http://indicepa.gov.it), e chi ha sviluppato, messo a disposizione e attualmente gestisce l'albo pop. Viene ovviamente riportato anche l'indirizzo del feed RSS attraverso il quale accedere all'albo pop. Altre modalità di accesso agli albi (ad esempio bot Telegram) non sono state analizzate.
+Una descrizione DCAT contiene informazioni relative alle modalità di accesso ad un dataset, ma anche metainformazioni sul dataset stesso quali, ad esempio, l'autore e la data di ultima modifica. Nel caso di una rappresentazione di Albi POP abbiamo ritenuto importante segnalare le seguenti informazioni: la pubblica amministrazione cui l'albo pop fa riferimento, in termini di [codice IPA](http://indicepa.gov.it), e chi ha sviluppato, messo a disposizione e attualmente gestisce l'albo pop. Viene ovviamente riportato anche l'indirizzo del feed [RSS](https://cyber.harvard.edu/rss/) attraverso il quale accedere all'albo pop. Altre modalità di accesso agli albi (ad esempio bot Telegram) non sono state analizzate.
 
+# Metadati di un Albo POP
+Ogni albo pop viene visto come un dataset, derivato dall'albo pretorio ufficiale della pubblica amministrazione di riferimento, e distribuito (dopo essere stato opportunamente tradotto) in [formato RSS](https://cyber.harvard.edu/rss/). Ricordiamo che in RDF/XML ogni istanza è univocamente identificata da una URI. Nel caso di dataset in DCAT_ap_it è opportuno anche specificare un identificativo univoco testuale del dataset. In questa proposta si la URI che identifica l'albo pop, che l'idenitificativo vengono ricavati in maniera univoca dal codice IPA della pubblica amministrazione cui l'albo si riferisce. Il frammento che segue si riferisce all'albo pretorio del  
+[Comune di Bagheria](http://comune.bagheria.pa.it/), il cui codice IPA è `c_a546`.
 
+    <dcat:Dataset rdf:about="http://albopop.it/pa/c_a546/dataset">
+      <dct:identifier>albopop:c_a546</dct:identifier>
+    ...
