@@ -85,3 +85,17 @@ Come detto in precedenza, il feed RSS viene visto come una _distribution_ dell'a
       </dcat:distribution>
     ...
     </dcat:Dataset>
+
+L'autore dell'albo POP (chi ha sviluppato e messo su lo scraper e il convertitore RSS) viene indicato come _publisher_. Per modellare questa persona è possibile utilizzare il vocabolario [Friend Of A Friend](http://www.foaf-project.org/) (FOAF).
+
+    <dcat:Dataset rdf:about="http://albopop.it/pa/c_a546/dataset">
+    ...
+      <dcat:publisher>
+        <dcatapit:Agent>
+           <dct:identifier>Mario Rossi</dct:identifier>
+           <foaf:name xml:lang="it">Mario Rossi</foaf:name>
+           <foaf:mail>mario.rossi@mail.com</foaf:mail>
+         </dcatapit:Agent>
+      </dcat:publisher>
+    ...
+    </dcat:Dataset>
