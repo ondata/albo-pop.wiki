@@ -17,10 +17,29 @@ Ogni albo pop viene visto come un dataset, derivato dall'albo pretorio ufficiale
     <dcat:Dataset rdf:about="http://albopop.it/pa/c_a546/dataset">
       <dct:identifier>albopop:c_a546</dct:identifier>
     ...
+    </dcat:Dataset>
 
 Titolo e descrizione riportano il nome della pubblica amministrazione, ma esplicitano anche che non si tratta di un dataset fornito dalla pubblica amministrazione stessa bensì di un albo pop.
 
+    <dcat:Dataset rdf:about="http://albopop.it/pa/c_a546/dataset">
     ...
       <dct:title>AlboPOP - Comune - Bagheria</dct:title>
       <dct:description>*non ufficiale* RSS feed dell'Albo Pretorio del Comune di Bagheria</dct:description>
     ...
+    </dcat:Dataset>
+
+Come tema del dataset è stato scelto _Governo e settore pubblico_ tra quelli indicati nella pagina [Temi e Dati](http://linee-guida-cataloghi-dati-profilo-dcat-ap-it.readthedocs.io/it/latest/temi.html) delle [Linee Guida per i cataloghi dati](http://linee-guida-cataloghi-dati-profilo-dcat-ap-it.readthedocs.io/it/latest/) rilasciate dall'AGenzia per l'Italia Digitale. Analogamente sono state indicate frequenza di aggiornamento giornaliera e linguaggio Italiano. Per tutti i dataset di Albo POP consigliamo di lasciare invariati questi metadati.
+
+    <dcat:Dataset rdf:about="http://albopop.it/pa/c_a546/dataset">
+    ...
+      <dcat:theme>http://publications.europa.eu/resource/authority/data-theme/GOVE</dcat:theme>
+      <dct:accrualPeriodicity rdf:resource="http://publications.europa.eu/resource/authority/frequency/DAILY"/>
+      <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+    ...
+    </dcat:Dataset>
+
+Infine, tra i metadati generali indichiamo con la proprietà _issued_ la data di rilascio dell'albo pop. Attenzione, questa data non riguarda la pagina ufficiale dell'albo pretorio ma è la data in cui è stato reso disponibile e pubblicizzato sul sito di albo pop il feed RSS.
+
+      <dct:issued rdf:datatype="&xsd;date">2017-01-01</dct:issued>
+    ...
+    </dcat:Dataset>
