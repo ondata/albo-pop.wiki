@@ -12,11 +12,13 @@ Nel seguito di questo documento, così come nell'esempio, verranno utilizzati i 
 
 | Prefisso | Namespace |
 |----------|-----------|
-|dcat|`http://www.w3.org/ns/dcat#`|
-|dcatapit|`http://dati.gov.it/onto/dcatapit#`|
-|foaf|`http://xmlns.com/foaf/0.1/`|
-|locn|`http://www.w3.org/ns/locn#`|
-|geo|`http://www.w3.org/2003/01/geo/wgs84_pos#`|
+|dcat|http://www.w3.org/ns/dcat#|
+|dcatapit|http://dati.gov.it/onto/dcatapit#|
+|foaf|http://xmlns.com/foaf/0.1/|
+|locn|http://www.w3.org/ns/locn#|
+|geo|http://www.w3.org/2003/01/geo/wgs84_pos#|
+|dct|http://purl.org/dc/terms/|
+
 
 
 # Elementi Caratterizzanti di un Albo POP
