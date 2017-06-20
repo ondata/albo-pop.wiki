@@ -7,7 +7,12 @@ Si ricorda che DCAT e DCAT_ap_it sono vocabolari [RDF](https://www.w3.org/RDF/).
 Inoltre molte scelte di disegno sono state mutuate dalle [specifiche dei feed RSS di Albo POP](http://albopop.it/specs/).
 
 # Namespaces
-TODO write me
+
+Nel seguito di questo documento, così come nell'esempio, verranno utilizzati i seguenti namespace:
+
+| Prefisso | Namespace |
+|----------|-----------|
+|dcatapit|`http://dati.gov.it/onto/dcatapit#`|
 
 # Elementi Caratterizzanti di un Albo POP
 
