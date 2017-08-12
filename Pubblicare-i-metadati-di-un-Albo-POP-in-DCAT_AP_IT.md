@@ -34,7 +34,7 @@ Ogni albo pop viene visto come un dataset, derivato dall'albo pretorio ufficiale
     ...
     </dcat:Dataset>
 
-Titolo e descrizione riportano il nome della pubblica amministrazione, ma esplicitano anche che non si tratta di un dataset fornito dalla pubblica amministrazione stessa bensì di un albo pop. Inoltre, come _landingPage_ non indichiamo una pagina sul sito della pubblica amministrazione ma la pagina della pubblic amministrazione sul sito di Albo POP.
+Titolo e descrizione riportano il nome della pubblica amministrazione, ma esplicitano anche che non si tratta di un dataset fornito dalla pubblica amministrazione stessa bensì di un albo pop. Inoltre, come _landingPage_ non indichiamo una pagina sul sito della pubblica amministrazione ma la pagina della pubblica amministrazione sul sito di Albo POP.
 
     <dcat:Dataset rdf:about="http://albopop.it/pa/c_a546/dataset">
     ...
