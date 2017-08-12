@@ -138,4 +138,5 @@ TODO
 
 # Catalogo
 
-TODO
+Il vocabolario DCAT permette di raggruppare i dataset in [cataloghi](http://linee-guida-cataloghi-dati-profilo-dcat-ap-it.readthedocs.io/it/latest/catalogo.html#). Si noti che un catalogo è un elenco di dataset, ma i singoli dataset esistono a prescindere dal catalogo (un po come il catalogo di una biblioteca) e lo stesso dataset può comparire in diversi cataloghi. I dataset sono collegati ai cataloghi attraverso la proprietà `dcat:dataset`
+
