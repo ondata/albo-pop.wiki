@@ -5,16 +5,16 @@ Il _Widget Albo POP_ è un elemento da inserire all'interno di pagine web per mo
 
 Guida Veloce
 ============
-Un widget albo pop deve essere collegato ad un feed RSS. Nelle pagine dei vari albi presenti sul sito [albopop.it](http://albopop.it) per goni albo è indicato il corrispondente feed RSS. Ad esempio nella pagina dell'[albo pop dell'Università di Catania](http://albopop.it/altrepa/unict/) è indicato come feed RSS [http://dev.opendatasicilia.it/albopop/unict/unict2RSS.php](http://dev.opendatasicilia.it/albopop/unict/unict2RSS.php). Per aggiungere un widget albo pop sul proprio sito web è sufficiente inserire il seguente codice nel punto della vostra pagina dove volete che il widget sia mostrato, curandosi di sostituire il feed RSS che usiamo a titolo di esempio (sempre  `http://dev.opendatasicilia.it/albopop/unict/unict2RSS.php`) con quello del feed relativo all'albo di vostro interesse.
+Un widget albo pop deve essere collegato ad un feed RSS. Nelle pagine dei vari albi presenti sul sito [albopop.it](http://albopop.it) per goni albo è indicato il corrispondente feed RSS. Ad esempio nella pagina dell'[albo pop dell'Università di Catania](http://albopop.it/altrepa/unict/) è indicato come feed RSS [http://www.opendatahacklab.org/albopop/unict/unict2RSS.php](http://www.opendatahacklab.org/albopop/unict/unict2RSS.php). Per aggiungere un widget albo pop sul proprio sito web è sufficiente inserire il seguente codice nel punto della vostra pagina dove volete che il widget sia mostrato, curandosi di sostituire il feed RSS che usiamo a titolo di esempio (sempre  `http://www.opendatahacklab.org/albopop/unict/unict2RSS.php`) con quello del feed relativo all'albo di vostro interesse.
 
-    <link rel="stylesheet" type="text/css" href="http://opendatahacklab.org/commons/css/albopopwidget.css" />
+    <link rel="stylesheet" type="text/css" href="http://www.opendatahacklab.org/commons/css/albopopwidget.css" />
     <div id="albopopwidget">
       <header>
         <a href="https://github.com/aborruso/albo-pop/wiki/Widget-Albo-POP">Albo POP Widget</a>
       </header>
       <script type="text/javascript" src="http://www.opendatahacklab.org/rss-tools/js/rss-tools.js"></script>
       <script type="text/javascript" defer>
-        drawRssWitdget("http://dev.opendatasicilia.it/albopop/unict/unict2RSS.php", "albopopwidget");
+        drawRssWitdget("http://www.opendatahacklab.org/albopop/unict/unict2RSS.php", "albopopwidget");
       </script>	
     </div>		
   
